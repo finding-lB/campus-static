@@ -125,7 +125,7 @@
       }
     ]
   },
-  "at": "2026-12-01T06:47:40.653Z",
+  "at": "2026-12-02T05:43:56.864Z",
   "stale": true,
-  "error": "yaowen: connect ETIMEDOUT 42.247.13.28:443; connect ENETUNREACH 2001:250:582e:f015:42:247:13:f215:443 - Local (:::0); tongzhi: connect ETIMEDOUT 42.247.13.28:443; connect ENETUNREACH 2001:250:582e:f015:42:247:13:f215:443 - Local (:::0)"
+  "error": "tongzhi: connect ETIMEDOUT 42.247.13.28:443; connect ENETUNREACH 2001:250:582e:f015:42:247:13:f215:443 - Local (:::0); yaowen: connect ETIMEDOUT 42.247.13.28:443; connect ENETUNREACH 2001:250:582e:f015:42:247:13:f215:443 - Local (:::0)"
 }
